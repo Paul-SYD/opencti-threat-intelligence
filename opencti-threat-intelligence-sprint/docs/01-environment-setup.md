@@ -2,7 +2,6 @@
 
 This is the step-by-step setup I used to build the OpenCTI lab on an Ubuntu virtual machine and connect it to the AlienVault OTX feed. Every step has a matching screenshot in [`assets/setup/`](../assets/setup/).
 
-> **Security note:** passwords, tokens and API keys below are placeholders. Never commit your real `.env` file, and blur or crop secrets in screenshots before publishing them.
 
 ## Contents
 - [Part A: Install Docker and OpenCTI](#part-a-install-docker-and-opencti)
