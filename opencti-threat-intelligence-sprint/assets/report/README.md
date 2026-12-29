@@ -2,7 +2,7 @@
 
 | File name | Figure |
 |---|---|
-| `overview-fig-01-opencti-overview-dashboard-use-the-scree.png` | OpenCTI overview dashboard. Use the screenshot from Task 3: Most Active Threats, Most Targeted Victims. |
+| `overview-fig-01-opencti-overview-dashboard-use-the-scree.png` | OpenCTI overview dashboard. |
 
 ## section-1
 
