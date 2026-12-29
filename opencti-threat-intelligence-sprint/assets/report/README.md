@@ -1,9 +1,4 @@
-# Report figures
-
-Save each OpenCTI screenshot in the matching sub-folder using the exact file name so the images appear in the report pages.
-
-
-## overview
+## Overview
 
 | File name | Figure |
 |---|---|
