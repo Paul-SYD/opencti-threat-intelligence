@@ -1,0 +1,9 @@
+.env
+*.env
+.env.*
+!.env.sample
+*.key
+*.pem
+secrets/
+.DS_Store
+Thumbs.db
