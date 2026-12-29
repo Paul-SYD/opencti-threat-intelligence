@@ -23,6 +23,6 @@ This report presents Fadurel's threat intelligence findings. It uses OpenCTI ana
 Analysis used a self-hosted OpenCTI instance with the AlienVault OTX connector. The Technology sector view (Section 1) used a 30-day window. The United States view (Section 2) used the OpenCTI "Top 10 Threats" view. The victim-profile work (Section 3) used the previous three months of threat data. Relationships and confidence levels guided prioritisation.
 
 ![OpenCTI overview dashboard. Use the screenshot from Task 3: Most Active Threats, Most Targeted Victims.](../../assets/report/overview/overview-fig-01-opencti-overview-dashboard.png)
-*Figure: OpenCTI overview dashboard. Use the screenshot from Task 3: Most Active Threats, Most Targeted Victims.*
+*Figure: OpenCTI overview dashboard. Most Active Threats, Most Targeted Victims.*
 
 ---
