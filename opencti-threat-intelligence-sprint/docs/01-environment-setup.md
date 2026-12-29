@@ -265,7 +265,5 @@ I went back to the OpenCTI dashboard to check that data was coming in.
 
 I navigated to **Entities → Organization** and searched for the company of interest. Once all the data had been ingested, the analysis could properly begin.
 
-![Step 25: Find the organisation under analysis](../assets/setup/step-25-find-organisation.png)
-
 ---
 Next: [Challenges and lessons learned](03-challenges-and-lessons.md) · [Main report](report/00-executive-summary-and-overview.md)
